@@ -1,5 +1,6 @@
 from .base import *
-from decouple import config
+from decouple import config, Csv
+
 
 DEBUG = True
 ALLOWED_HOSTS = config('ALLOWED_HOSTS', default='127.0.0.1,localhost').split(',')
