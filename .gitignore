@@ -1,11 +1,26 @@
+# محیط مجازی
 venv/
-.env/
-__pycache__/
-.vscode/
-*.pyc
-staticfiles/
-.env2
-*.log
-db.sqlite3
+.venv/
 
+# متغیرهای محیطی (فایل، نه پوشه)
+.env
+.env.*
+!.env.example
+
+# پایتون
+__pycache__/
+*.pyc
+
+# دیتابیس و لاگ
+db.sqlite3
+*.sqlite3
+*.log
+
+# فایل‌های آپلودی و استاتیک تولیدشده
 media/
+staticfiles/
+
+# ادیتور و سیستم‌عامل
+.vscode/
+.idea/
+.DS_Store
